@@ -1,0 +1,18 @@
+# Frontend
+movie-frontend/node_modules
+movie-frontend/build
+
+# Backend
+movie-backend/target
+movie-backend/bin
+
+# Eclipse
+.project
+.classpath
+.settings
+
+# VS Code
+.vscode
+
+# Environment
+.env
